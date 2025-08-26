@@ -1,0 +1,19 @@
+﻿  Debug.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8): warning C4099: 'SDL_Texture': type name first seen using 'class' now seen using 'struct'
+  (compiling source file 'Debug.cpp')
+      C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8):
+      see declaration of 'SDL_Texture'
+  
+  main.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Debug.h(10,7): warning C4099: 'SDL_Texture': type name first seen using 'struct' now seen using 'class'
+  (compiling source file 'main.cpp')
+      C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8):
+      see declaration of 'SDL_Texture'
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\FrameTime.h(48,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\main.cpp(102,22): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\main.cpp(120,18): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  DotEngine.vcxproj -> C:\Users\wiley\Desktop\DotEngine - Copy\x64\Debug\DotEngine.exe

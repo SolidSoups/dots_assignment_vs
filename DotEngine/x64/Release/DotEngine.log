@@ -1,0 +1,43 @@
+﻿  DotRenderer.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\DotRenderer.cpp(109,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\DotRenderer.cpp(109,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Dots.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8): warning C4099: 'SDL_Texture': type name first seen using 'class' now seen using 'struct'
+  (compiling source file 'Dots.cpp')
+      C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8):
+      see declaration of 'SDL_Texture'
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(45,27): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(46,27): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(65,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(66,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(85,47): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Dots.cpp(94,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Game.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8): warning C4099: 'SDL_Texture': type name first seen using 'class' now seen using 'struct'
+  (compiling source file 'Game.cpp')
+      C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8):
+      see declaration of 'SDL_Texture'
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Game.cpp(158,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Game.cpp(183,16): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Game.cpp(252,19): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Game.cpp(273,18): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  main.cpp
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\Debug.h(10,7): warning C4099: 'SDL_Texture': type name first seen using 'struct' now seen using 'class'
+  (compiling source file 'main.cpp')
+      C:\Users\wiley\Desktop\DotEngine - Copy\include\SDL3\SDL_render.h(133,8):
+      see declaration of 'SDL_Texture'
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\FrameTime.h(48,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\main.cpp(103,22): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\main.cpp(121,18): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\wiley\Desktop\DotEngine - Copy\DotEngine\main.cpp(125,26): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  Generating code
+  27 of 1594 functions ( 1.7%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  DotEngine.vcxproj -> C:\Users\wiley\Desktop\DotEngine - Copy\x64\Release\DotEngine.exe
